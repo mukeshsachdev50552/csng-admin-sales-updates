@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "5.9",
-  "notes": "Sales 5.9: Window Display me party ab portal ki apni Service Invoice customer list se chunti hai (jo party portal accept karega wahi dikhegi), aur scheme na ho to saaf message. Har company ka apna portal session (purani cookies clear, Admin ka apna login). Baaki sab waisa hi.",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.9/Sales-v5.9.apk",
-  "sha256": "bb1c3d7a83a825450c9c0bae38711893c34c8a24cb1459a9cd6504318cd54677"
+  "versionCode": 60,
+  "versionName": "5.10",
+  "notes": "Sales 5.10: Window Display screen ab portal jaisa - wahi fields, party ke aage .. button se portal ki party list (code aur naam), Load button hata, party+month chunte hi scheme khud load, amount me available pehle se. Party matching har company ke apne portal code se, company-wise yaad. Baaki sab waisa hi.",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.10/Sales-v5.10.apk",
+  "sha256": "4c7cf05b6055f4d8dff0f9e7a0e79e36047bb30b8eda13623361168ceffb377f"
 }
