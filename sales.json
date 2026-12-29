@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "5.6",
-  "notes": "Sales 5.6: Window Display ka portal login theek (portal ka apna Login button dabta hai, galti hone par portal ki asli wajah dikhti hai), aur us mahine ki Service Invoices ki list - View / Edit / Delete har row par, Delete aur Edit pe pehle app ki pushti. Baaki app waisa hi.",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.6/Sales-v5.6.apk",
-  "sha256": "0e62d517447dcfc533965d45924efc3ad159a9f64412ada17967c1335306da32"
+  "versionCode": 57,
+  "versionName": "5.7",
+  "notes": "Sales 5.7: in-app update install theek - APK ab My Files > Downloads (Sales-update.apk) me dikhta hai, install screen app khud kholta hai, \"install unknown apps\" permission maangta hai, aur na khule to file ki jagah batata hai. Window Display (5.6) waisa hi.",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.7/Sales-v5.7.apk",
+  "sha256": "2a87fc6e02f884e192268cab2eec83f310f50095da0ce9322d396fc943440dba"
 }
