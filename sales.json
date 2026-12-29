@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "5.5",
-  "notes": "Sales 5.5: Window Display entry - pick party and month, the app loads the scheme from the CSNG portal and shows the available amount, then saves the Service Invoice (Display Scheme, WD001) after one confirmation. All other functions unchanged.",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.5/Sales-v5.5.apk",
-  "sha256": "ef9e25d29961bbc9e3a3a80c8f4696c96929421379ad38fe9cc933eea48d4669"
+  "versionCode": 56,
+  "versionName": "5.6",
+  "notes": "Sales 5.6: Window Display ka portal login theek (portal ka apna Login button dabta hai, galti hone par portal ki asli wajah dikhti hai), aur us mahine ki Service Invoices ki list - View / Edit / Delete har row par, Delete aur Edit pe pehle app ki pushti. Baaki app waisa hi.",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.6/Sales-v5.6.apk",
+  "sha256": "0e62d517447dcfc533965d45924efc3ad159a9f64412ada17967c1335306da32"
 }
