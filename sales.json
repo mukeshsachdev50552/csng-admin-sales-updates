@@ -1,1 +1,7 @@
-{"versionCode": 54, "versionName": "5.4", "notes": "Sales 5.4: Billed / Not Billed Party report - salesman column fix. The salesman name now comes only from the exact Salesman Name column; a wrong column (area/state) can no longer appear there, and a missing value shows as -. Not mandatory.", "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.4/Sales-v5.4.apk", "sha256": "796a84aa0af13300a21a80593d4e9e5d85860d05d558cf379d65fe828cc32f26"}
+{
+  "versionCode": 55,
+  "versionName": "5.5",
+  "notes": "Sales 5.5: Window Display entry - pick party and month, the app loads the scheme from the CSNG portal and shows the available amount, then saves the Service Invoice (Display Scheme, WD001) after one confirmation. All other functions unchanged.",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.5/Sales-v5.5.apk",
+  "sha256": "ef9e25d29961bbc9e3a3a80c8f4696c96929421379ad38fe9cc933eea48d4669"
+}
