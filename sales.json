@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "5.13",
-  "notes": "Window Display entry - party picker fix (rows read from the dialog markup the portal actually sends, retries, real HTTP status in the diagnostic line)",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.13/Sales-v5.13.apk",
-  "sha256": "25062c6a11b92e16e22ad0e8c6d29c2b984745979a04348a93d7321d4019ece3"
+  "versionCode": 64,
+  "versionName": "5.14",
+  "notes": "Window Display entry - party picker fixed: data-rk is on the <tr> tag, parser now matches it; retries kept; diagnostic line prints small per-attempt numbers",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.14/Sales-v5.14.apk",
+  "sha256": "8efa62f3580080b573fb5052898a93d288fca44ddf905612494f446df88ea49d"
 }
