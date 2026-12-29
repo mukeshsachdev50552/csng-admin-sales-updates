@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "5.10",
-  "notes": "Sales 5.10: Window Display screen ab portal jaisa - wahi fields, party ke aage .. button se portal ki party list (code aur naam), Load button hata, party+month chunte hi scheme khud load, amount me available pehle se. Party matching har company ke apne portal code se, company-wise yaad. Baaki sab waisa hi.",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.10/Sales-v5.10.apk",
-  "sha256": "4c7cf05b6055f4d8dff0f9e7a0e79e36047bb30b8eda13623361168ceffb377f"
+  "versionCode": 61,
+  "versionName": "5.11",
+  "notes": "Sales 5.11: portal ki party list ab app ke andar khulti hai - request wahi jo portal bhejta hai (execute @all, mahina, tareekh, page size). Baaki 5.10 jaisa: portal jaisi screen, .. button, party+month par scheme khud load, teen alag sandesh.",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.11/Sales-v5.11.apk",
+  "sha256": "b8a1a3b511dff9404464f913a81f6e6b0175f3df2df15761aafe7bd3485af0dc"
 }
