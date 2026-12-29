@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "5.14",
-  "notes": "Window Display entry - party picker fixed: data-rk is on the <tr> tag, parser now matches it; retries kept; diagnostic line prints small per-attempt numbers",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.14/Sales-v5.14.apk",
-  "sha256": "8efa62f3580080b573fb5052898a93d288fca44ddf905612494f446df88ea49d"
+  "versionCode": 65,
+  "versionName": "5.15",
+  "notes": "Window Display entry - deterministic portal navigation (Create New found by id content:create, menu retry, route line in the diagnostic block)",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.15/Sales-v5.15.apk",
+  "sha256": "f5a81c1e4d8a8b4762881d006b04a4a762c51f1abf803fa4fa27aa7ce96ab327"
 }
