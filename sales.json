@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "5.11",
-  "notes": "Sales 5.11: portal ki party list ab app ke andar khulti hai - request wahi jo portal bhejta hai (execute @all, mahina, tareekh, page size). Baaki 5.10 jaisa: portal jaisi screen, .. button, party+month par scheme khud load, teen alag sandesh.",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.11/Sales-v5.11.apk",
-  "sha256": "b8a1a3b511dff9404464f913a81f6e6b0175f3df2df15761aafe7bd3485af0dc"
+  "versionCode": 62,
+  "versionName": "5.12",
+  "notes": "Sales 5.12: party list ke neeche chhoti jaanch line - portal ne kya jawab diya (HTTP, bytes, kitni rows, kaunsa request, aur table na ho to jawab ka pehla hissa). Isse failure dikhta hai, andaza nahi lagana padta. Baaki 5.11 jaisa.",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.12/Sales-v5.12.apk",
+  "sha256": "9c88478ee2f5b32c2c527a53963a2bc51823a491d40944da3edd42c0971895af"
 }
