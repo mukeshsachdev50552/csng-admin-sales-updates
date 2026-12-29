@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "5.8",
-  "notes": "Sales 5.8: 5.7 install nahi hota tha (resources.arsc compressed) - ab 5.5/5.6 jaisa hi packaged, install ho jayega. Andar wahi: update APK My Files > Downloads me, install screen khud khulta hai, permission maangta hai, file ki jagah batata hai. Window Display waisa hi.",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.8/Sales-v5.8.apk",
-  "sha256": "df3e764d7532a43afed040ea248e88cb69f1f19084a8995cb9de85d5e9f4b3f7"
+  "versionCode": 59,
+  "versionName": "5.9",
+  "notes": "Sales 5.9: Window Display me party ab portal ki apni Service Invoice customer list se chunti hai (jo party portal accept karega wahi dikhegi), aur scheme na ho to saaf message. Har company ka apna portal session (purani cookies clear, Admin ka apna login). Baaki sab waisa hi.",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.9/Sales-v5.9.apk",
+  "sha256": "bb1c3d7a83a825450c9c0bae38711893c34c8a24cb1459a9cd6504318cd54677"
 }
