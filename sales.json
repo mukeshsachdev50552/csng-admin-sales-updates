@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "5.7",
-  "notes": "Sales 5.7: in-app update install theek - APK ab My Files > Downloads (Sales-update.apk) me dikhta hai, install screen app khud kholta hai, \"install unknown apps\" permission maangta hai, aur na khule to file ki jagah batata hai. Window Display (5.6) waisa hi.",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.7/Sales-v5.7.apk",
-  "sha256": "2a87fc6e02f884e192268cab2eec83f310f50095da0ce9322d396fc943440dba"
+  "versionCode": 58,
+  "versionName": "5.8",
+  "notes": "Sales 5.8: 5.7 install nahi hota tha (resources.arsc compressed) - ab 5.5/5.6 jaisa hi packaged, install ho jayega. Andar wahi: update APK My Files > Downloads me, install screen khud khulta hai, permission maangta hai, file ki jagah batata hai. Window Display waisa hi.",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.8/Sales-v5.8.apk",
+  "sha256": "df3e764d7532a43afed040ea248e88cb69f1f19084a8995cb9de85d5e9f4b3f7"
 }
