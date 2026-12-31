@@ -1,7 +1,7 @@
 {
-  "versionCode": 67,
-  "versionName": "5.17",
-  "notes": "Shared JPG fix - share images are checked for blank/black and re-drawn from a clean white container if needed; JPEG parts composited on white",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.17/Sales-v5.17.apk",
-  "sha256": "cfd8e112f32dbc8db3b497a8cc38cf3aea1c5bd9dd4feadc5345fb884e7adfb0"
+  "versionCode": 68,
+  "versionName": "5.18",
+  "notes": "Install screen fixed (UpdateInstaller class was missing from the app) + 5.17 shared JPG fix + 5.16 category fix",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.18/Sales-v5.18.apk",
+  "sha256": "07d7190721964d251b3f49cf60a0e8daf2034ea4f1b45f31e9b077885156ff3d"
 }
