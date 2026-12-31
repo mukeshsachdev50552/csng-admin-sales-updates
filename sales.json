@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "5.18",
-  "notes": "Install screen fixed (UpdateInstaller class was missing from the app) + 5.17 shared JPG fix + 5.16 category fix",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.18/Sales-v5.18.apk",
-  "sha256": "07d7190721964d251b3f49cf60a0e8daf2034ea4f1b45f31e9b077885156ff3d"
+  "versionCode": 69,
+  "versionName": "5.19",
+  "notes": "UpdateInstaller moved into the primary dex so the install screen opens; update card now shows the build version",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.19/Sales-v5.19.apk",
+  "sha256": "f82a1b9c1ceb1d8f73e8a3232c1244d4979d4cde0c5a83cac48529167976c089"
 }
