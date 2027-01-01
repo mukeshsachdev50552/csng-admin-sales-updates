@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "5.19",
-  "notes": "UpdateInstaller moved into the primary dex so the install screen opens; update card now shows the build version",
-  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.19/Sales-v5.19.apk",
-  "sha256": "f82a1b9c1ceb1d8f73e8a3232c1244d4979d4cde0c5a83cac48529167976c089"
+  "versionCode": 70,
+  "versionName": "5.20",
+  "notes": "Top-salesman bars fixed (fill rule had lost its background and height) plus 5.19 install fix, 5.17 shared JPG fix, 5.16 category fix",
+  "url": "https://github.com/mukeshsachdev50552/csng-admin-sales-updates/releases/download/sales-v5.20/Sales-v5.20.apk",
+  "sha256": "0135f916368d439d64feb950576fe615fe43a954a7823546c62c3eaf1c53a253"
 }
